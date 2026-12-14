@@ -1,0 +1,1 @@
+# NaatalOignon_v0.5_Assistant_Wolof_Prototyp
